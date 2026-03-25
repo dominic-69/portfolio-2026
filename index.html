@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dominic M. Bince | Python Full Stack Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.5/bundled/lenis.min.js"></script>
+</head>
+<body>
+
+<canvas id="grid-canvas"></canvas>
+<div class="bg-glow"></div>
+<div class="bg-glow glow-2"></div>
+<div class="cursor"></div>
+<div class="cursor-outline"></div>
+
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <span>Python</span><span class="dot">◆</span>
+    <span>Django</span><span class="dot">◆</span>
+    <span>React</span><span class="dot">◆</span>
+    <span>DRF</span><span class="dot">◆</span>
+    <span>PostgreSQL</span><span class="dot">◆</span>
+    <span>JWT Auth</span><span class="dot">◆</span>
+    <span>Redux</span><span class="dot">◆</span>
+    <span>Tailwind</span><span class="dot">◆</span>
+    <span>REST APIs</span><span class="dot">◆</span>
+    <span>Full Stack Dev</span><span class="dot">◆</span>
+    <span>Python</span><span class="dot">◆</span>
+    <span>Django</span><span class="dot">◆</span>
+    <span>React</span><span class="dot">◆</span>
+    <span>DRF</span><span class="dot">◆</span>
+    <span>PostgreSQL</span><span class="dot">◆</span>
+    <span>JWT Auth</span><span class="dot">◆</span>
+    <span>Redux</span><span class="dot">◆</span>
+    <span>Tailwind</span><span class="dot">◆</span>
+    <span>REST APIs</span><span class="dot">◆</span>
+    <span>Full Stack Dev</span><span class="dot">◆</span>
+  </div>
+</div>
+
+<nav>
+  <div class="nav-container">
+    <h2 class="logo">Dominic<span>.</span></h2>
+    <ul>
+      <li><a href="#" class="nav-link" data-text="Home">Home</a></li>
+      <li><a href="#skills" class="nav-link" data-text="Skills">Skills</a></li>
+      <li><a href="#projects" class="nav-link" data-text="Work">Work</a></li>
+      <li><a href="#contact" class="nav-link" data-text="Contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-resume-btn" onclick="openResume()">Resume</button>
+      <a href="mailto:dominicmbince@gmail.com" class="nav-cta">Let's Talk →</a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="badge-wrap" data-aos="fade-down" data-aos-duration="800">
+      <span class="badge"><span class="badge-dot"></span>Available for AI & Python Roles</span>
+    </div>
+    <h1 data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">
+      <span class="glitch" data-text="Dominic">Dominic</span><br>
+      <span class="glitch name-second" data-text="M. Bince">M. Bince</span>
+    </h1>
+    <div class="typing-wrap" data-aos="fade-up" data-aos-duration="900" data-aos-delay="200">
+      <span class="typing-prefix">&lt;</span>
+      <h2 id="typing"></h2>
+      <span class="typing-suffix">/&gt;</span>
+    </div>
+    <p data-aos="fade-up" data-aos-duration="900" data-aos-delay="300">Python Full Stack Developer specializing in building scalable web applications with Django and React.</p>
+    <div class="hero-btns" data-aos="fade-up" data-aos-duration="900" data-aos-delay="400">
+      <button class="btn-primary" onclick="lenis.scrollTo('#projects')">
+        <span>View Portfolio</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+      <button class="btn-secondary" onclick="openResume()">View Full CV</button>
+    </div>
+
+    <div class="stat-cards" data-aos="fade-up" data-aos-delay="600">
+      <div class="stat-card"><div class="stat-num">3+</div><div class="stat-label">Projects Shipped</div></div>
+      <div class="stat-card"><div class="stat-num">AI</div><div class="stat-label">Specialization</div></div>
+      <div class="stat-card"><div class="stat-num">1yr+</div><div class="stat-label">Experience</div></div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <span>scroll</span>
+  </div>
+</section>
+
+<section id="skills" class="skills-orbit-section">
+  <div class="section-header" data-aos="fade-up">
+    <div class="section-tag">CORE EXPERTISE</div>
+    <h2 class="section-title">Technical <span class="accent-text">Universe</span></h2>
+    <p>Architecture, Logic, and Interface</p>
+  </div>
+  
+  <div class="skills-container">
+    <div class="skills-pillars" data-aos="fade-right">
+        <div class="pillar">
+            <h4>Backend Architecture</h4>
+            <p>Django, DRF, Python, JWT</p>
+        </div>
+        <div class="pillar">
+            <h4>Frontend Interaction</h4>
+            <p>React, Redux, Tailwind CSS</p>
+        </div>
+        <div class="pillar">
+            <h4>Data Management</h4>
+            <p>PostgreSQL, SQL, Django ORM</p>
+        </div>
+    </div>
+
+    <div class="orbit-wrapper" data-aos="zoom-in">
+        <div class="center-core">
+          <div class="core-ring"></div>
+          <div class="core-text">AI</div>
+        </div>
+        <div class="orbit-line"></div>
+        <div class="orbit-items">
+          <div class="skill-orb" style="--i:1;"><span>React</span></div>
+          <div class="skill-orb" style="--i:2;"><span>Redux</span></div>
+          <div class="skill-orb" style="--i:3;"><span>Python</span></div>
+          <div class="skill-orb" style="--i:4;"><span>Django</span></div>
+          <div class="skill-orb" style="--i:5;"><span>DRF</span></div>
+          <div class="skill-orb" style="--i:6;"><span>PostgreSQL</span></div>
+          <div class="skill-orb" style="--i:7;"><span>ORM</span></div>
+          <div class="skill-orb" style="--i:8;"><span>JWT</span></div>
+          <div class="skill-orb" style="--i:9;"><span>Git</span></div>
+          <div class="skill-orb" style="--i:10;"><span>Tailwind</span></div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="projects-section">
+  <div class="section-header" data-aos="fade-up">
+    <div class="section-tag">SELECTED WORK</div>
+    <h2 class="section-title">.Selected<span class="accent-text">Works</span>()</h2>
+  </div>
+  
+  <div class="bento-grid">
+    <div class="bento-item wide tilt-card" data-aos="fade-right">
+      <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=1000&auto=format&fit=crop');"></div>
+      <div class="project-number">01</div>
+      <div class="bento-content">
+        <span class="tag">React • Redux • DRF</span>
+        <h3>Furniture E-Commerce</h3>
+        <p>Full-stack app with JWT auth and optimized ORM queries.</p>
+        <div class="project-arrow">→</div>
+      </div>
+    </div>
+
+    <div class="bento-item tall tilt-card" data-aos="fade-left">
+      <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1501504905252-473c47e087f8?q=80&w=1000&auto=format&fit=crop');"></div>
+      <div class="project-number">02</div>
+      <div class="bento-content">
+        <span class="tag">Django • SQL</span>
+        <h3>Student LMS</h3>
+        <p>Learning Management System with custom Admin and Student panels.</p>
+        <div class="project-arrow">→</div>
+      </div>
+    </div>
+
+    <div class="bento-item wide tilt-card" data-aos="fade-up">
+      <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1558494949-ef010cbdcc51?q=80&w=1000&auto=format&fit=crop');"></div>
+      <div class="project-number">03</div>
+      <div class="bento-content">
+        <span class="tag">DRF • PostgreSQL</span>
+        <h3>Backend API System</h3>
+        <p>Scalable e-commerce backend with secure endpoints and RESTful standards.</p>
+        <div class="project-arrow">→</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="resume-modal" class="modal">
+  <div class="modal-content">
+    <span class="close-modal" onclick="closeResume()">&times;</span>
+    <div class="resume-scroll-container">
+      <header class="resume-header">
+        <h1>DOMINIC M BINCE</h1>
+        <p class="subtitle">Python Full Stack Developer</p>
+        <div class="resume-contact">
+          <span>✉️ dominicmbince@gmail.com</span> | 
+          <span>📞 +916235164707</span> | 
+          <span>📍 Kochi</span>
+        </div>
+        <div class="resume-links">
+          <a href="https://linkedin.com/in/dominic-m-bince-4168ab36a/" target="_blank">LinkedIn</a> | 
+          <a href="https://github.com/dominic-69" target="_blank">GitHub</a>
+        </div>
+      </header>
+      <div class="resume-section">
+        <h3>Professional Summary</h3>
+        <p>Motivated Python Full Stack Developer with hands-on experience in building scalable web applications using Django, Django REST Framework (DRF), and React. Skilled in REST API development, authentication & authorization, database management, and state-driven frontend design.</p>
+      </div>
+      <div class="resume-section">
+        <h3>Work Experience</h3>
+        <div class="experience-item">
+          <h4>Python / Django Developer (Intern / Trainee)</h4>
+          <ul>
+            <li>Designed and developed REST APIs using Django REST Framework.</li>
+            <li>Implemented CRUD operations and business logic using Django ORM.</li>
+            <li>Worked on authentication & authorization using JWT.</li>
+            <li>Built APIs for real-world use cases including e-commerce and management systems.</li>
+            <li>Tested APIs using Postman and debugged backend issues.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="resume-section">
+        <h3>Technical Skills</h3>
+        <div class="skills-list">
+          <p><strong>Frontend:</strong> HTML5, CSS3, React.js, Redux, Tailwind CSS.</p>
+          <p><strong>Backend:</strong> Python, Django, Django REST Framework (DRF).</p>
+          <p><strong>Databases:</strong> PostgreSQL, SQLite.</p>
+          <p><strong>Concepts:</strong> RESTful APIs, JWT Authentication, Role-Based Authorization, Django ORM.</p>
+        </div>
+      </div>
+      <div class="resume-section">
+        <h3>Projects</h3>
+        <div class="project-item">
+          <h4>E-Commerce Furniture Website - Full Stack</h4>
+          <ul>
+            <li>Developed a full-stack e-commerce application with Admin and User roles.</li>
+            <li>Implemented JWT-based authentication and role-based authorization.</li>
+            <li>Optimized database queries using Django ORM for improved performance.</li>
+          </ul>
+        </div>
+        <div class="project-item">
+          <h4>E-Commerce Backend System</h4>
+          <ul>
+            <li>Designed and developed a scalable e-commerce backend API.</li>
+            <li>Applied role-based API permissions (public/protected endpoints).</li>
+          </ul>
+        </div>
+      </div>
+      <div class="resume-section">
+        <h3>Education</h3>
+        <div class="education-item">
+          <h4>Higher Secondary School</h4>
+          <p>SMHSS MURICKASSERY | 2023 – 2025</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="contact" class="contact-section">
+  <div class="contact-card-main" data-aos="fade-up">
+    <div class="contact-left">
+      <div class="section-tag">GET IN TOUCH</div>
+      <h2>Ready to<br><span class="accent-text">Innovate?</span></h2>
+      <p>Reach out to discuss your next project or role.</p>
+      <div class="social-pills">
+        <a href="https://github.com/dominic-69" target="_blank" class="social-pill">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+        <a href="https://linkedin.com/in/dominic-m-bince-4168ab36a/" target="_blank" class="social-pill">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+    <div class="contact-right">
+      <a href="mailto:dominicmbince@gmail.com" class="contact-method-pill">
+        <span class="icon">✉️</span>
+        <div class="text">
+          <small>Email Me</small>
+          <strong>dominicmbince@gmail.com</strong>
+        </div>
+        <span class="pill-arrow">→</span>
+      </a>
+      <a href="tel:+916235164707" class="contact-method-pill">
+        <span class="icon">📞</span>
+        <div class="text">
+          <small>Call Me</small>
+          <strong>+91 6235164707</strong>
+        </div>
+        <span class="pill-arrow">→</span>
+      </a>
+      <div class="availability-badge">
+        <span class="avail-dot"></span>
+        Open to work — responding within 24hrs
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-logo">Dominic<span>.</span></span>
+    <p>&copy; 2026 Dominic M. Bince. Built with Precision.</p>
+    <a href="#" onclick="lenis.scrollTo('body')" class="footer-top">↑ Top</a>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
